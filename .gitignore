@@ -1,0 +1,9 @@
+# Ignore sensitive credential files
+.env
+
+# Ignore temporary OS or editor configurations
+.DS_Store
+.vscode/
+
+# Optional: Ignore uploaded user images if you don't want your local test images on GitHub
+assets/images/*

@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Spicy Peri Peri Chicken",
+        "price": "$15.90",
+        "description": "Succulent chicken with signature hot peri peri sauce.",
+        "image": "chiken.png",
+        "link": "dish-details.php?id=1"
+    },
+    {
+        "id": 2,
+        "name": "Fiery Jalapeno Burger",
+        "price": "$14.50",
+        "description": "Cuculent chicken with signature hot Jalapeno Burger.",
+        "image": "burger.png",
+        "link": "dish-details.php?id=2"
+    },
+    {
+        "id": 3,
+        "name": "Chili Garlic Noodles",
+        "price": "$12.00",
+        "description": "Succulent chicken with signature hot peri peri sauce.",
+        "image": "noodles.png",
+        "link": "dish-details.php?id=3"
+    }
+]
